@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ขอบคุณพี่ดูม สวัสดีปีใหม่</title>
+    <title>ของขวัญปีใหม่</title>
     <style>
-        /* แก้ไขจาก - เป็น * เพื่อให้ box-sizing ทำงานกับทุกองค์ประกอบ */
         * {
             box-sizing: border-box;
         }
@@ -18,25 +17,22 @@
             min-height: 100vh;
             margin: 0;
             font-family: Tahoma, sans-serif;
-            background: radial-gradient(circle at 78% 14%, #261d4a 0%, #110f2c 42%, #070514 100%);
+            background: radial-gradient(circle at 78% 14%, #1d2d63 0%, #0b1330 42%, #050814 100%);
             overflow: hidden;
             position: relative;
             padding: 20px;
             color: #ffffff;
         }
 
-        /* แสงจันทร์และแสงฟุ้งสีชมพู-ทองทั่วท้องฟ้า */
+        /* แสงจันทร์ฟุ้งนวลทั่วท้องฟ้า */
         .moonlight-wash {
             position: fixed;
             inset: 0;
-            background:
-                radial-gradient(circle at 82% 16%, rgba(255, 240, 195, 0.16) 0%, rgba(255, 190, 215, 0.08) 38%, rgba(0, 0, 0, 0) 70%),
-                radial-gradient(circle at 20% 80%, rgba(255, 150, 185, 0.14) 0%, rgba(255, 209, 102, 0.06) 40%, rgba(0, 0, 0, 0) 75%);
+            background: radial-gradient(circle at 82% 16%, rgba(255, 244, 200, 0.14) 0%, rgba(166, 193, 255, 0.05) 38%, rgba(0, 0, 0, 0) 70%);
             z-index: 0;
             pointer-events: none;
         }
 
-        /* Canvas สำหรับดวงดาว หิ่งห้อย และกลีบกุหลาบโปรยปราย */
         #nightCanvas {
             position: fixed;
             inset: 0;
@@ -49,7 +45,7 @@
         /* พระจันทร์และเมฆบางลอยผ่าน */
         .moon-wrap {
             position: fixed;
-            top: 48px;
+            top: 52px;
             right: 8.5%;
             z-index: 1;
             pointer-events: none;
@@ -59,17 +55,17 @@
             position: absolute;
             top: 50%;
             left: 50%;
-            width: 230px;
-            height: 230px;
+            width: 220px;
+            height: 220px;
             transform: translate(-50%, -50%);
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(255, 248, 220, 0.34) 0%, rgba(255, 214, 226, 0.14) 48%, rgba(255, 236, 179, 0) 72%);
+            background: radial-gradient(circle, rgba(255, 249, 219, 0.3) 0%, rgba(255, 236, 179, 0.1) 48%, rgba(255, 236, 179, 0) 72%);
             animation: pulseHalo 5s ease-in-out infinite alternate;
         }
 
         @keyframes pulseHalo {
-            0% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.85; }
-            100% { transform: translate(-50%, -50%) scale(1.07); opacity: 1; }
+            0% { transform: translate(-50%, -50%) scale(0.96); opacity: 0.85; }
+            100% { transform: translate(-50%, -50%) scale(1.06); opacity: 1; }
         }
 
         .moon {
@@ -78,7 +74,7 @@
             height: 82px;
             border-radius: 50%;
             background: radial-gradient(circle at 30% 28%, #fffef8 0%, #fff2c4 56%, #edd082 100%);
-            box-shadow: 0 0 30px rgba(255, 244, 194, 0.85), 0 0 70px rgba(255, 198, 218, 0.4);
+            box-shadow: 0 0 28px rgba(255, 244, 194, 0.8), 0 0 65px rgba(255, 228, 145, 0.35);
         }
 
         .moon-crater {
@@ -93,12 +89,12 @@
 
         .soft-cloud {
             position: fixed;
-            top: 84px;
+            top: 86px;
             right: 4%;
-            width: 160px;
-            height: 36px;
+            width: 150px;
+            height: 34px;
             border-radius: 999px;
-            background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 224, 236, 0.14) 45%, rgba(255, 255, 255, 0) 100%);
+            background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(214, 226, 255, 0.11) 45%, rgba(255, 255, 255, 0) 100%);
             filter: blur(6px);
             z-index: 1;
             pointer-events: none;
@@ -106,60 +102,60 @@
         }
 
         @keyframes driftCloud {
-            0% { transform: translateX(20px); opacity: 0.55; }
-            100% { transform: translateX(-38px); opacity: 0.92; }
+            0% { transform: translateX(18px); opacity: 0.55; }
+            100% { transform: translateX(-34px); opacity: 0.9; }
         }
 
-        /* ทุ่งกุหลาบขาว ชมพู และแดงหลายชั้นแบบจัดเต็ม */
+        /* ทุ่งกุหลาบขาวผสมชมพูหลายชั้น */
         .meadow-layer {
             position: fixed;
             bottom: 0;
             left: 0;
             width: 100%;
-            height: 340px;
+            height: 300px;
             z-index: 1;
             pointer-events: none;
         }
 
         .meadow-mist {
             position: absolute;
-            bottom: 85px;
+            bottom: 75px;
             left: 0;
             width: 100%;
-            height: 150px;
-            background: radial-gradient(ellipse at center, rgba(255, 198, 218, 0.22) 0%, rgba(255, 209, 102, 0.08) 45%, rgba(255, 224, 236, 0) 75%);
-            filter: blur(10px);
+            height: 110px;
+            background: radial-gradient(ellipse at center, rgba(255, 224, 236, 0.12) 0%, rgba(255, 224, 236, 0) 72%);
+            filter: blur(8px);
         }
 
         .meadow-hill-far {
             position: absolute;
             bottom: 0;
-            left: -10%;
-            width: 120%;
-            height: 240px;
-            background: radial-gradient(ellipse at top, #281b2e 0%, #0e0a16 88%);
-            border-radius: 50% 50% 0 0 / 74px 74px 0 0;
+            left: -8%;
+            width: 116%;
+            height: 215px;
+            background: radial-gradient(ellipse at top, #16363e 0%, #09171e 88%);
+            border-radius: 50% 50% 0 0 / 68px 68px 0 0;
         }
 
         .meadow-hill-mid {
             position: absolute;
             bottom: 0;
-            left: -10%;
-            width: 120%;
-            height: 182px;
-            background: radial-gradient(ellipse at top, #1f3d3b 0%, #0b1819 90%);
-            border-radius: 50% 50% 0 0 / 56px 56px 0 0;
+            left: -8%;
+            width: 116%;
+            height: 162px;
+            background: radial-gradient(ellipse at top, #1d4448 0%, #09151b 90%);
+            border-radius: 50% 50% 0 0 / 52px 52px 0 0;
         }
 
         .meadow-hill-front {
             position: absolute;
             bottom: 0;
-            left: -10%;
-            width: 120%;
-            height: 112px;
-            background: radial-gradient(ellipse at top, #26524e 0%, #081214 92%);
-            border-radius: 50% 50% 0 0 / 38px 38px 0 0;
-            box-shadow: 0 -12px 38px rgba(255, 194, 216, 0.2);
+            left: -8%;
+            width: 116%;
+            height: 106px;
+            background: radial-gradient(ellipse at top, #275557 0%, #071015 92%);
+            border-radius: 50% 50% 0 0 / 36px 36px 0 0;
+            box-shadow: 0 -10px 32px rgba(255, 214, 230, 0.11);
         }
 
         #roseField {
@@ -167,7 +163,7 @@
             bottom: 0;
             left: 0;
             width: 100%;
-            height: 340px;
+            height: 300px;
             overflow: hidden;
         }
 
@@ -175,38 +171,95 @@
             position: absolute;
             transform-origin: bottom center;
             animation: swayFlower var(--sway-dur, 4s) ease-in-out infinite alternate;
-            filter: drop-shadow(0 0 10px rgba(255, 196, 216, 0.42));
+            filter: drop-shadow(0 0 8px rgba(255, 222, 236, 0.35));
         }
 
         @keyframes swayFlower {
-            0% { transform: rotate(-4.5deg); }
-            100% { transform: rotate(4.5deg); }
+            0% { transform: rotate(-4.2deg); }
+            100% { transform: rotate(4.2deg); }
         }
 
-        /* แสงฟุ้งสีชมพู-ทองด้านหลังการ์ด */
+        /* น้องแมวดำเดินไปมา */
+        .black-cat-wrap {
+            position: fixed;
+            bottom: 62px;
+            left: 0;
+            z-index: 2;
+            pointer-events: none;
+            filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+            animation: catWalkAcross 18s linear infinite;
+        }
+
+        @keyframes catWalkAcross {
+            0%   { transform: translateX(-12vw) scaleX(1); }
+            48%  { transform: translateX(105vw) scaleX(1); }
+            50%  { transform: translateX(105vw) scaleX(-1); }
+            98%  { transform: translateX(-12vw) scaleX(-1); }
+            100% { transform: translateX(-12vw) scaleX(1); }
+        }
+
+        .cat-body-bob {
+            animation: bodyBob 0.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes bodyBob {
+            0%   { transform: translateY(0px); }
+            100% { transform: translateY(-2.5px); }
+        }
+
+        .cat-leg-front-l, .cat-leg-back-r {
+            transform-origin: center top;
+            animation: legSwingA 0.5s ease-in-out infinite alternate;
+        }
+        .cat-leg-front-r, .cat-leg-back-l {
+            transform-origin: center top;
+            animation: legSwingB 0.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes legSwingA {
+            0%   { transform: rotate(-18deg); }
+            100% { transform: rotate(18deg); }
+        }
+        @keyframes legSwingB {
+            0%   { transform: rotate(18deg); }
+            100% { transform: rotate(-18deg); }
+        }
+
+        .cat-tail {
+            transform-origin: 32px 62px;
+            animation: wagTail 1.4s ease-in-out infinite alternate;
+        }
+
+        @keyframes wagTail {
+            0%   { transform: rotate(-10deg); }
+            100% { transform: rotate(14deg); }
+        }
+
+        .cat-eyes {
+            transform-origin: 85px 42px;
+            animation: blinkEyes 4.5s infinite;
+        }
+
+        @keyframes blinkEyes {
+            0%, 92%, 100% { transform: scaleY(1); }
+            95% { transform: scaleY(0.1); }
+        }
+
         .glow-bg {
             position: absolute;
-            width: min(95vw, 520px);
-            height: min(95vw, 520px);
+            width: 470px;
+            height: 470px;
             border-radius: 50%;
-            background: radial-gradient(circle, rgba(255, 194, 218, 0.24) 0%, rgba(255, 209, 102, 0.14) 42%, rgba(0, 0, 0, 0) 72%);
+            background: radial-gradient(circle, rgba(255, 214, 228, 0.16) 0%, rgba(255, 209, 102, 0.1) 45%, rgba(0, 0, 0, 0) 72%);
             z-index: 1;
             pointer-events: none;
-            animation: glowPulse 6s ease-in-out infinite alternate;
         }
 
-        @keyframes glowPulse {
-            0% { transform: scale(0.95); opacity: 0.8; }
-            100% { transform: scale(1.06); opacity: 1; }
-        }
-
-        /* ส่วนหัวข้อความ */
         .header-box {
             position: relative;
             z-index: 3;
             text-align: center;
-            margin-bottom: 14px;
-            padding: 0 10px;
+            margin-bottom: 12px;
         }
 
         .badge {
@@ -215,48 +268,45 @@
             color: #4d1424;
             font-size: 13px;
             font-weight: bold;
-            padding: 6px 18px;
+            padding: 5px 16px;
             border-radius: 999px;
-            box-shadow: 0 0 18px rgba(255, 196, 216, 0.55);
-            margin-bottom: 10px;
-            letter-spacing: 0.5px;
+            box-shadow: 0 0 16px rgba(255, 209, 224, 0.45);
+            margin-bottom: 8px;
         }
 
         .main-title {
             margin: 0;
-            font-size: 32px;
+            font-size: 30px;
             color: #fff9fb;
-            text-shadow: 0 2px 18px rgba(255, 190, 214, 0.65);
+            text-shadow: 0 2px 16px rgba(255, 210, 226, 0.5);
         }
 
         .sub-title {
             margin: 6px 0 0;
             font-size: 14px;
-            color: #f3e4ee;
-            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.7);
+            color: #dce7ff;
+            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.65);
         }
 
-        /* การ์ดกระจกตรงกลางพร้อมกล่องของขวัญ SVG */
         .stage-card {
             position: relative;
             z-index: 3;
-            background: rgba(24, 16, 46, 0.52);
+            background: rgba(15, 24, 56, 0.52);
             backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 224, 236, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.24);
             border-radius: 28px;
-            padding: 20px 36px 26px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 0 24px rgba(255, 214, 228, 0.1);
+            padding: 20px 44px 26px;
+            box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55), inset 0 0 22px rgba(255, 240, 246, 0.08);
             display: flex;
             flex-direction: column;
             align-items: center;
             width: min(92vw, 410px);
-            margin-bottom: 58px;
+            margin-bottom: 52px;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .stage-card:hover {
-            box-shadow: 0 24px 56px rgba(0, 0, 0, 0.62), 0 0 32px rgba(255, 186, 210, 0.24);
+            box-shadow: 0 22px 52px rgba(0, 0, 0, 0.6), 0 0 28px rgba(255, 204, 222, 0.16);
         }
 
         .gift-btn {
@@ -267,7 +317,6 @@
             flex-direction: column;
             align-items: center;
             padding: 6px 16px;
-            -webkit-tap-highlight-color: transparent;
         }
 
         .gift-btn:not(.is-open):hover {
@@ -303,24 +352,21 @@
             font-size: 19px;
             color: #ffe08a;
             font-weight: bold;
-            text-shadow: 0 2px 12px rgba(255, 214, 110, 0.5);
+            text-shadow: 0 2px 10px rgba(255, 214, 110, 0.45);
         }
 
         .hint-text {
             margin-top: 6px;
             font-size: 13px;
-            color: #ebd4e4;
-            text-align: center;
+            color: #c8d6f7;
         }
 
-        /* หน้าต่าง Modal ข้อความขอบคุณ */
         .overlay {
             display: none;
             position: fixed;
             inset: 0;
-            background-color: rgba(8, 5, 20, 0.74);
-            backdrop-filter: blur(5px);
-            -webkit-backdrop-filter: blur(5px);
+            background-color: rgba(4, 8, 22, 0.72);
+            backdrop-filter: blur(4px);
             justify-content: center;
             align-items: center;
             z-index: 10;
@@ -338,19 +384,18 @@
         }
 
         .modal-box {
-            background: linear-gradient(180deg, #ffffff 0%, #fff4f8 100%);
+            background: linear-gradient(180deg, #ffffff 0%, #fff6f9 100%);
             padding: 30px 24px;
             border-radius: 24px;
-            width: min(92vw, 375px);
+            width: min(92vw, 365px);
             text-align: center;
-            box-shadow: 0 22px 54px rgba(0, 0, 0, 0.6), 0 0 34px rgba(255, 184, 210, 0.48);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(255, 194, 216, 0.4);
             color: #333;
             animation: popCard 0.32s cubic-bezier(0.22, 1, 0.36, 1);
-            border: 1px solid rgba(255, 200, 218, 0.6);
         }
 
         @keyframes popCard {
-            from { transform: scale(0.9) translateY(14px); opacity: 0; }
+            from { transform: scale(0.9) translateY(12px); opacity: 0; }
             to { transform: scale(1) translateY(0); opacity: 1; }
         }
 
@@ -365,26 +410,25 @@
             margin: 0 0 12px;
             color: #d6304a;
             font-size: 22px;
-            line-height: 1.4;
         }
 
         .modal-box p {
             margin: 0;
             color: #444;
-            line-height: 1.75;
+            line-height: 1.7;
             font-size: 15px;
         }
 
         .close-btn {
             margin-top: 22px;
-            padding: 11px 30px;
+            padding: 10px 28px;
             font-size: 16px;
             background: linear-gradient(135deg, #ec4863, #d62846);
             color: white;
             border: none;
             border-radius: 12px;
             cursor: pointer;
-            box-shadow: 0 6px 16px rgba(214, 40, 70, 0.35);
+            box-shadow: 0 6px 16px rgba(214, 40, 70, 0.3);
             transition: transform 0.15s ease, filter 0.15s ease;
         }
 
@@ -394,11 +438,8 @@
         }
 
         @media (max-width: 600px) {
-            body {
-                padding: 16px;
-            }
             .moon-wrap {
-                top: 22px;
+                top: 24px;
                 right: 6%;
             }
             .moon {
@@ -406,26 +447,18 @@
                 height: 58px;
             }
             .moon-halo {
-                width: 145px;
-                height: 145px;
+                width: 140px;
+                height: 140px;
             }
             .soft-cloud {
-                top: 46px;
+                top: 48px;
                 width: 110px;
             }
             .main-title {
                 font-size: 26px;
             }
-            .sub-title {
-                font-size: 13px;
-            }
-            .stage-card {
-                padding: 16px 22px 22px;
-                margin-bottom: 44px;
-            }
-            .meadow-layer,
-            #roseField {
-                height: 260px;
+            .black-cat-wrap {
+                bottom: 50px;
             }
         }
     </style>
@@ -449,13 +482,13 @@
     <div class="glow-bg"></div>
 
     <div class="header-box">
-        <div class="badge">✨ HAPPY NEW YEAR</div>
-        <h1 class="main-title">ขอบคุณพี่น้าาา</h1>
-        <p class="sub-title">สวัสดีปีใหม่ ท่ามกลางทุ่งกุหลาบขาวชมพูและแสงจันทร์คืนพิเศษ</p>
+        <div class="badge">🎉 HAPPY NEW YEAR</div>
+        <h1 class="main-title">ของขวัญปีใหม่</h1>
+        <p class="sub-title">ส่งต่อคำขอบคุณและความปรารถนาดีในค่ำคืนพิเศษ</p>
     </div>
 
     <div class="stage-card">
-        <button class="gift-btn" id="giftBox" onclick="openBox()" aria-label="กดเปิดกล่องของขวัญ">
+        <button class="gift-btn" id="giftBox" onclick="openBox()">
             <svg width="200" height="200" viewBox="0 -20 120 150">
                 <ellipse cx="60" cy="120" rx="40" ry="7" fill="rgba(0,0,0,0.38)"/>
                 <path d="M60 36L96 52L60 68L24 52L60 36Z" fill="#780000"/>
@@ -485,7 +518,7 @@
                     <circle cx="60" cy="40" r="5" fill="#FFE082" stroke="#E09F3E" stroke-width="1.5"/>
                 </g>
             </svg>
-            <span class="gift-label" id="labelText">🎁 กดเปิดกล่องของขวัญปีใหม่</span>
+            <span class="gift-label" id="labelText">🎁 กดเปิดกล่องของขวัญ</span>
         </button>
         <span class="hint-text">คลิกที่กล่องเพื่อเปิดคำอวยพรและเล่นเพลง</span>
     </div>
@@ -498,11 +531,53 @@
         <div class="meadow-hill-front"></div>
     </div>
 
-    <!-- หน้าต่าง Modal ข้อความขอบคุณพี่สาว -->
+    <!-- แมวดำเดินไปมาบนทุ่งกุหลาบ -->
+    <div class="black-cat-wrap">
+        <svg width="95" height="75" viewBox="0 0 120 95">
+            <g class="cat-body-bob">
+                <!-- หาง -->
+                <path class="cat-tail" d="M32 62 Q12 58 10 38 Q9 28 16 28 Q21 28 19 36 Q18 50 35 55" fill="#1a1a2e" stroke="#2d2d44" stroke-width="1"/>
+                
+                <!-- ขาหลังขวา (ด้านหลัง) -->
+                <rect class="cat-leg-back-r" x="34" y="64" width="9" height="22" rx="4.5" fill="#121222" style="transform-box: fill-box;"/>
+                <!-- ขาหน้าขวา (ด้านหลัง) -->
+                <rect class="cat-leg-front-r" x="68" y="64" width="9" height="22" rx="4.5" fill="#121222" style="transform-box: fill-box;"/>
+
+                <!-- ลำตัว -->
+                <ellipse cx="56" cy="60" rx="26" ry="16" fill="#1a1a2e"/>
+
+                <!-- ขาหลังซ้าย (ด้านหน้า) -->
+                <rect class="cat-leg-back-l" x="40" y="65" width="9" height="22" rx="4.5" fill="#25253d" style="transform-box: fill-box;"/>
+                <!-- ขาหน้าซ้าย (ด้านหน้า) -->
+                <rect class="cat-leg-front-l" x="62" y="65" width="9" height="22" rx="4.5" fill="#25253d" style="transform-box: fill-box;"/>
+
+                <!-- หัว -->
+                <circle cx="82" cy="43" r="16" fill="#1a1a2e"/>
+                <!-- หูหลัง -->
+                <polygon points="73,34 72,18 82,29" fill="#121222"/>
+                <!-- หูหน้า -->
+                <polygon points="82,31 85,16 93,31" fill="#1a1a2e"/>
+                <polygon points="84,29 86,20 91,29" fill="#3b2d44"/>
+
+                <!-- ตาและจมูก -->
+                <g class="cat-eyes">
+                    <ellipse cx="89" cy="41" rx="3" ry="3.8" fill="#ffd166"/>
+                    <circle cx="90" cy="40.5" r="1.2" fill="#111"/>
+                    <circle cx="88.5" cy="39.5" r="0.9" fill="#fff"/>
+                </g>
+                <polygon points="96,45 99,45 97.5,47.5" fill="#ff9ebb"/>
+
+                <!-- ปลอกคอและกระดิ่งสีทอง -->
+                <path d="M72 54 Q82 58 91 53" stroke="#e63946" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <circle cx="88" cy="56" r="2.8" fill="#ffd166"/>
+            </g>
+        </svg>
+    </div>
+
     <div class="overlay" id="myModal">
         <div class="modal-box">
             <div class="surprise-top">🎉 สวัสดีปีใหม่!</div>
-            <h2>✨ ขอบคุณพี่นะค้าบ</h2>
+            <h2>ขอบคุณและสวัสดีปีใหม่นะครับ!</h2>
             <p>ขอบคุณสำหรับมิตรภาพดีๆที่มีให้กันตลอดปีที่ผ่านมา ดีใจที่ได้รู้จักกันนะครับ ขอให้ปีใหม่นี้เป็นปีที่ใจดีกับพี่มากๆ มีแต่รอยยิ้ม สุขภาพแข็งแรง และสมหวังในทุกสิ่งที่ตั้งใจไว้เลยนะค้าบ ✨</p>
             <button class="close-btn" onclick="closeBox()">ปิดกล่อง</button>
         </div>
@@ -511,28 +586,21 @@
     <audio id="mp3Player" src="song.mp3" loop></audio>
 
     <script>
-        // สร้างทุ่งดอกกุหลาบขาว ชมพู และแดงหนาแน่นหลายชั้นทั่วพื้นที่ด้านล่าง
+        // สร้างทุ่งดอกกุหลาบขาวผสมชมพูหลายชั้นทั่วแนวทุ่ง
         const roseField = document.getElementById("roseField");
-        const flowerCount = Math.max(76, Math.floor(window.innerWidth / 14));
+        const flowerCount = Math.max(52, Math.floor(window.innerWidth / 21));
         const rosePalettes = [
-            // กุหลาบขาวอมชมพู
             { outer: "#fff9fb", mid: "#ffe3ed", inner: "#ffb3cc", stroke: "#e598b3" },
-            // กุหลาบชมพูหวาน
             { outer: "#ffcadc", mid: "#ff9ebb", inner: "#ff759f", stroke: "#d95b82" },
-            // กุหลาบแดงกำมะหยี่
-            { outer: "#e63956", mid: "#c9183a", inner: "#9e0b27", stroke: "#ff8fa3" },
-            // กุหลาบขาวบริสุทธิ์
-            { outer: "#ffffff", mid: "#fff0f5", inner: "#ffd6e5", stroke: "#d8b4c2" },
-            // กุหลาบแดงกุหลาบสด
-            { outer: "#ff4d6d", mid: "#d90429", inner: "#a4133c", stroke: "#ffccd5" }
+            { outer: "#ffffff", mid: "#fff0f5", inner: "#ffd6e5", stroke: "#d8b4c2" }
         ];
 
         for (let i = 0; i < flowerCount; i++) {
             const depth = Math.random();
-            const leftPct = (i / flowerCount) * 100 + (Math.random() * 2.6 - 1.3);
-            const scale = 0.56 + depth * 0.78;
-            const bottomOffset = 4 + depth * 140;
-            const swayDur = (2.6 + Math.random() * 2.6).toFixed(2) + "s";
+            const leftPct = (i / flowerCount) * 100 + (Math.random() * 2.2 - 1.1);
+            const scale = 0.54 + depth * 0.68;
+            const bottomOffset = 8 + depth * 116;
+            const swayDur = (2.8 + Math.random() * 2.5).toFixed(2) + "s";
             const swayDelay = (-Math.random() * 4).toFixed(2) + "s";
             const palette = rosePalettes[i % rosePalettes.length];
 
@@ -540,30 +608,29 @@
             stem.className = "rose-stem";
             stem.style.left = leftPct + "%";
             stem.style.bottom = bottomOffset + "px";
-            stem.style.zIndex = Math.floor(depth * 12);
+            stem.style.zIndex = Math.floor(depth * 10);
             stem.style.setProperty("--sway-dur", swayDur);
             stem.style.animationDelay = swayDelay;
 
             stem.innerHTML = `
-                <svg width="${48 * scale}" height="${122 * scale}" viewBox="0 0 48 122">
-                    <path d="M24 122 Q22 78 24 38" stroke="#428f73" stroke-width="2.6" fill="none"/>
-                    <ellipse cx="12" cy="88" rx="7.5" ry="4" transform="rotate(-24 12 88)" fill="#2d6a54"/>
-                    <ellipse cx="36" cy="80" rx="7.5" ry="4" transform="rotate(24 36 80)" fill="#2d6a54"/>
+                <svg width="${44 * scale}" height="${115 * scale}" viewBox="0 0 44 115">
+                    <path d="M22 115 Q21 75 22 36" stroke="#4f997f" stroke-width="2.5" fill="none"/>
+                    <ellipse cx="11" cy="84" rx="7" ry="3.8" transform="rotate(-24 11 84)" fill="#3b7862"/>
+                    <ellipse cx="33" cy="78" rx="7" ry="3.8" transform="rotate(24 33 78)" fill="#3b7862"/>
 
-                    <g transform="translate(24, 28)">
-                        <circle cx="0" cy="0" r="15.5" fill="${palette.outer}" stroke="${palette.stroke}" stroke-width="0.9"/>
-                        <path d="M-12.5 -4.5 C-13.5 8, -3.5 14.5, 4.5 12.5 C-2.5 9, -5.5 2, -4.5 -7 Z" fill="${palette.mid}"/>
-                        <path d="M12.5 -4.5 C13.5 8, 3.5 14.5, -4.5 12.5 C2.5 9, 5.5 2, 4.5 -7 Z" fill="${palette.mid}"/>
-                        <path d="M-9 -10 C-2 -16, 8 -14, 10 -4.5 C4.5 -9, -3.5 -9, -9 -5.5 Z" fill="${palette.mid}"/>
-                        <circle cx="0" cy="1" r="8.5" fill="${palette.inner}" stroke="${palette.stroke}" stroke-width="0.7"/>
-                        <path d="M-4.5 1 C-4.5 -4.5, 4.5 -5.5, 4.5 0 C4.5 4.5, -1 5.5, -2.5 2.5" fill="none" stroke="${palette.stroke}" stroke-width="1.4" stroke-linecap="round"/>
+                    <g transform="translate(22, 26)">
+                        <circle cx="0" cy="0" r="13.5" fill="${palette.outer}" stroke="${palette.stroke}" stroke-width="0.9"/>
+                        <path d="M-11 -4 C-12 7, -3 13, 4 11 C-2 8, -5 2, -4 -6 Z" fill="${palette.mid}"/>
+                        <path d="M11 -4 C12 7, 3 13, -4 11 C2 8, 5 2, 4 -6 Z" fill="${palette.mid}"/>
+                        <path d="M-8 -9 C-2 -14, 7 -12, 9 -4 C4 -8, -3 -8, -8 -5 Z" fill="${palette.mid}"/>
+                        <circle cx="0" cy="1" r="7.5" fill="${palette.inner}" stroke="${palette.stroke}" stroke-width="0.7"/>
+                        <path d="M-4 1 C-4 -4, 4 -5, 4 0 C4 4, -1 5, -2 2" fill="none" stroke="${palette.stroke}" stroke-width="1.3" stroke-linecap="round"/>
                     </g>
                 </svg>
             `;
             roseField.appendChild(stem);
         }
 
-        // Canvas ดวงดาว หิ่งห้อย และกลีบกุหลาบโปรยปราย
         const canvas = document.getElementById("nightCanvas");
         const ctx = canvas.getContext("2d");
 
@@ -574,7 +641,7 @@
         resizeCanvas();
         window.addEventListener("resize", resizeCanvas);
 
-        const stars = Array.from({ length: 110 }, () => ({
+        const stars = Array.from({ length: 105 }, () => ({
             x: Math.random() * canvas.width,
             y: Math.random() * (canvas.height * 0.68),
             r: Math.random() * 1.6 + 0.4,
@@ -582,40 +649,18 @@
             speed: Math.random() * 0.02 + 0.005
         }));
 
-        const fireflies = Array.from({ length: 30 }, () => ({
+        const fireflies = Array.from({ length: 28 }, () => ({
             x: Math.random() * canvas.width,
-            y: canvas.height * 0.58 + Math.random() * (canvas.height * 0.36),
+            y: canvas.height * 0.62 + Math.random() * (canvas.height * 0.34),
             vx: (Math.random() - 0.5) * 0.45,
             vy: (Math.random() - 0.5) * 0.3,
             r: Math.random() * 2.1 + 1,
             phase: Math.random() * Math.PI * 2
         }));
 
-        // กลีบกุหลาบโปรยปรายสีชมพู แดง และขาวอมชมพู
-        const petalColors = [
-            "rgba(255, 117, 159, 0.85)",
-            "rgba(230, 57, 86, 0.8)",
-            "rgba(255, 194, 216, 0.85)",
-            "rgba(255, 240, 245, 0.8)"
-        ];
-
-        const petals = Array.from({ length: 34 }, () => ({
-            x: Math.random() * canvas.width,
-            y: Math.random() * canvas.height,
-            size: Math.random() * 5.5 + 4.5,
-            speedY: Math.random() * 0.75 + 0.45,
-            driftX: Math.random() * 0.6 - 0.3,
-            swayPhase: Math.random() * Math.PI * 2,
-            swaySpeed: Math.random() * 0.025 + 0.012,
-            angle: Math.random() * Math.PI * 2,
-            spin: (Math.random() - 0.5) * 0.025,
-            color: petalColors[Math.floor(Math.random() * petalColors.length)]
-        }));
-
         function animateNight() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-            // วาดดวงดาวระยิบระยับ
             for (const s of stars) {
                 s.alpha += s.speed;
                 if (s.alpha > 1 || s.alpha < 0.2) s.speed *= -1;
@@ -625,48 +670,23 @@
                 ctx.fill();
             }
 
-            // วาดหิ่งห้อยเหนือทุ่งกุหลาบ
             for (const ff of fireflies) {
                 ff.x += ff.vx;
                 ff.y += ff.vy;
                 ff.phase += 0.04;
                 if (ff.x < 0 || ff.x > canvas.width) ff.vx *= -1;
-                if (ff.y < canvas.height * 0.56 || ff.y > canvas.height - 15) ff.vy *= -1;
+                if (ff.y < canvas.height * 0.6 || ff.y > canvas.height - 15) ff.vy *= -1;
 
-                const glow = 0.38 + Math.sin(ff.phase) * 0.35;
+                const glow = 0.35 + Math.sin(ff.phase) * 0.35;
                 ctx.beginPath();
-                ctx.arc(ff.x, ff.y, ff.r * 2.5, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(255, 224, 150, ${glow * 0.24})`;
+                ctx.arc(ff.x, ff.y, ff.r * 2.4, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 236, 160, ${glow * 0.22})`;
                 ctx.fill();
 
                 ctx.beginPath();
                 ctx.arc(ff.x, ff.y, ff.r, 0, Math.PI * 2);
                 ctx.fillStyle = `rgba(255, 244, 190, ${glow})`;
                 ctx.fill();
-            }
-
-            // วาดกลีบกุหลาบค่อยๆ โปรยปรายทั่วหน้าจอ
-            for (const p of petals) {
-                p.y += p.speedY;
-                p.swayPhase += p.swaySpeed;
-                p.x += p.driftX + Math.sin(p.swayPhase) * 0.6;
-                p.angle += p.spin;
-
-                if (p.y > canvas.height + 20) {
-                    p.y = -20;
-                    p.x = Math.random() * canvas.width;
-                }
-                if (p.x > canvas.width + 20) p.x = -20;
-                if (p.x < -20) p.x = canvas.width + 20;
-
-                ctx.save();
-                ctx.translate(p.x, p.y);
-                ctx.rotate(p.angle);
-                ctx.fillStyle = p.color;
-                ctx.beginPath();
-                ctx.ellipse(0, 0, p.size, p.size * 0.6, 0, 0, Math.PI * 2);
-                ctx.fill();
-                ctx.restore();
             }
 
             requestAnimationFrame(animateNight);
@@ -694,9 +714,9 @@
 
             modalEl.classList.remove("show");
             document.getElementById("giftBox").classList.remove("is-open");
-            document.getElementById("labelText").innerText = "🎁 กดเปิดกล่องของขวัญปีใหม่";
+            document.getElementById("labelText").innerText = "🎁 กดเปิดกล่องของขวัญ";
         }
     </script>
 
 </body>
-</html>
+</html> 
